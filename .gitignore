@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+node_modules/
+
+# AI models — too large for GitHub (4+ GB each)
+*.gguf
+*.bin
+
+# Audio — voice reference and temp files are personal/private
+*.wav
+*.mp3
+
+# Environment variables
+.env
+
+# OS clutter
+.DS_Store
+Thumbs.dbtts-env/
